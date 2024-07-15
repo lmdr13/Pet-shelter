@@ -1,0 +1,16 @@
+@font-face {
+    font-family: Arial;
+    src: url();
+}
+header {
+position: absolute;
+width: 1200px;
+height: 60px;
+left: 40px;
+top: 30px;
+}
+body {
+position: relative;
+width: 1280px;
+height: 3796px;
+}
