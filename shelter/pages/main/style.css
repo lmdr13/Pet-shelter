@@ -1,16 +1,227 @@
 @font-face {
-    font-family: Arial;
-    src: url();
+    font-family: "Arial-regular";
+    src: url(../../assets/fonts/arial/arial-regular.ttf);
 }
-header {
-position: absolute;
-width: 1200px;
-height: 60px;
-left: 40px;
-top: 30px;
+@font-face {
+    font-family: "Georgia-regular";
+    src: url(../../assets/fonts/georgia/georgia-regular.ttf);
 }
 body {
-position: relative;
-width: 1280px;
-height: 3796px;
+    margin: 0 0 0 0;    
+}
+.header-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+    width: 1200px;
+    height: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 30px;
+    margin: 0 auto;
+}
+.header {
+    position: absolute;
+    width: 100%;
+    z-index: 1;    
+}
+.logo {
+    width: 184px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-text {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-family: "Georgia-regular";
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 35.2px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    margin: 0 0 0 0;
+    color:#F1CDB3;
+}
+.logo-subtext {
+    display: flex;
+    align-items: center;
+    font-family: "Arial-regular";
+    margin: 0 0 0 0;    
+    color:#FFFFFF;    
+font-size: 13px;
+font-weight: 400;
+line-height: 14.95px;
+letter-spacing: 0.1em;
+text-align: left;
+}
+.header-list {
+    width: 443px;
+height: 27px;
+
+    margin: 0 0 0 0;
+    padding-left: 0;
+    gap: 10px;
+
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+}
+.header-item {
+    height: 27px;
+}
+.header-link {
+
+    font-family: "Arial-regular";
+font-size: 15px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+
+
+    color: #CDCDCD;
+    text-decoration: none;
+}
+.header-link:hover {
+        color:#FAFAFA;
+        padding-bottom: 3px;
+        border-bottom: solid 3px #F1CDB3;
+      
+}
+
+
+
+.Not_only {
+    width: 100%;
+    height: 908px;
+    background-image: url(../../assets/img/start-screen-gradient-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.Not_only-screen{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+    padding-top: 90px;
+    width: 1200px;
+    height: 728px;
+}
+.Not_only-text {
+font-family: "Georgia-regular";
+font-size: 44px;
+font-weight: 400;
+line-height: 57.2px;
+text-align: left;
+color: #FFFFFF;
+}
+.Not_only-subtext {
+font-family: "Arial-regular";
+font-size: 15px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+color: #CDCDCD;
+}
+.bigText-size {
+    position: relative;
+    /* padding-top: 133px;*/
+    width: 310px;
+    height: 114px;
+}
+.smallText-size {
+    position: relative;
+    /*padding-top: 66px;*/
+    width: 460px;
+    height: 72px;
+}
+.Not_only-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 460px;
+    height: 322px;
+}
+.Not_only-puppy {
+   position: absolute;
+   top: 180px;
+   left: 502px;
+}
+.Not_only-button {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 207px;
+    height: 52px;
+    background-color :#F1CDB3;
+    border-radius: 100px;
+    padding: 15px 45px 15px 45px;
+}
+.Not_only-button-text {
+    white-space: nowrap;
+    font-family: "Georgia-regular";
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.1px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#292929;
+}
+.Not_only-button { border: none; outline: none; }
+.Not_only-button:active {
+    background-color: antiquewhite;
+}
+.Not_only-button:hover {
+    cursor: pointer;
+}
+
+.About {
+    background-color: #FFFFFF;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.about-content {
+    width: 1200px;
+    height: 408px;
+    padding: 0px 175px 0px 175px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-container {
+    width: 1280px;
+    height: 588px;
+    display: flex;
+    align-items: center;
+
+}
+.about-heading {
+    width: 370px;
+font-family: "Georgia-regular";
+font-size: 35px;
+font-weight: 400;
+line-height: 45.5px;
+letter-spacing: 0.06em;
+text-align: left;
+color:#545454;
+
+}
+.subheading {
+    width: 430px;
+font-family: "Arial-regular";
+font-size: 15px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+color:#4C4C4C;
+
 }
