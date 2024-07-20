@@ -85,7 +85,6 @@ body {
     text-align: left;
     text-decoration: none;
     color: #FAFAFA;
-    padding-bottom: 3px;
     border-bottom: solid 3px #F1CDB3;
 }
 .header-item {
@@ -96,6 +95,7 @@ body {
     font-size: 15px;
     font-weight: 400;
     line-height: 24px;
+    padding-bottom: 3px;
     text-align: left;
     color: #CDCDCD;
     text-decoration: none;
@@ -104,7 +104,7 @@ body {
 .header-link:hover {
     transition: 0.1s;
     color:#FAFAFA;
-    padding-bottom: 3px;
+    padding-bottom: 4px;
     border-bottom: solid 3px #F1CDB3;      
 }
 
@@ -544,8 +544,7 @@ body {
 }
 .help-dog {
     width: 505px;
-height: 261px;
-
+    height: 261px;
 }
 .content {
     display: flex;
