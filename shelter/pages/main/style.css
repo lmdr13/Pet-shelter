@@ -6,8 +6,14 @@
     font-family: "Georgia-regular";
     src: url(../../assets/fonts/georgia/georgia-regular.ttf);
 }
+html {
+    scroll-behavior: smooth;
+}
 body {
-    margin: 0 0 0 0;    
+    margin: 0 0 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
 }
 .header-container {
     position: relative;
@@ -27,6 +33,7 @@ body {
     z-index: 1;    
 }
 .logo {
+    text-decoration: none;
     width: 184px;
     height: 60px;
     display: flex;
@@ -53,45 +60,54 @@ body {
     font-family: "Arial-regular";
     margin: 0 0 0 0;    
     color:#FFFFFF;    
-font-size: 13px;
-font-weight: 400;
-line-height: 14.95px;
-letter-spacing: 0.1em;
-text-align: left;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 14.95px;
+    letter-spacing: 0.1em;
+    text-align: left;
 }
 .header-list {
     width: 443px;
-height: 27px;
-
+    height: 27px;
     margin: 0 0 0 0;
     padding-left: 0;
     gap: 10px;
-
     display: flex;
     list-style: none;
     justify-content: space-between;
+}
+.header-link-first-child {
+    margin: 0 0 0 0;
+    font-family: "Arial-regular";
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    text-decoration: none;
+    color: #FAFAFA;
+    padding-bottom: 3px;
+    border-bottom: solid 3px #F1CDB3;
 }
 .header-item {
     height: 27px;
 }
 .header-link {
-
     font-family: "Arial-regular";
-font-size: 15px;
-font-weight: 400;
-line-height: 24px;
-text-align: left;
-
-
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
     color: #CDCDCD;
     text-decoration: none;
 }
+
 .header-link:hover {
-        color:#FAFAFA;
-        padding-bottom: 3px;
-        border-bottom: solid 3px #F1CDB3;
-      
+    transition: 0.1s;
+    color:#FAFAFA;
+    padding-bottom: 3px;
+    border-bottom: solid 3px #F1CDB3;      
 }
+
 
 
 
@@ -114,20 +130,20 @@ text-align: left;
     height: 728px;
 }
 .Not_only-text {
-font-family: "Georgia-regular";
-font-size: 44px;
-font-weight: 400;
-line-height: 57.2px;
-text-align: left;
-color: #FFFFFF;
+    font-family: "Georgia-regular";
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 57.2px;
+    text-align: left;
+    color: #FFFFFF;
 }
 .Not_only-subtext {
-font-family: "Arial-regular";
-font-size: 15px;
-font-weight: 400;
-line-height: 24px;
-text-align: left;
-color: #CDCDCD;
+    font-family: "Arial-regular";
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #CDCDCD;
 }
 .bigText-size {
     position: relative;
@@ -175,12 +191,16 @@ color: #CDCDCD;
     color:#292929;
 }
 .Not_only-button { border: none; outline: none; }
-.Not_only-button:active {
-    background-color: antiquewhite;
-}
+
 .Not_only-button:hover {
     cursor: pointer;
+    background-color:#FDDCC4;
+    transition: background-color 0.5s ease-in-out;
 }
+
+
+
+
 
 .About {
     background-color: #FFFFFF;
@@ -206,22 +226,512 @@ color: #CDCDCD;
 }
 .about-heading {
     width: 370px;
-font-family: "Georgia-regular";
-font-size: 35px;
-font-weight: 400;
-line-height: 45.5px;
-letter-spacing: 0.06em;
-text-align: left;
-color:#545454;
+    font-family: "Georgia-regular";
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#545454;
 
 }
 .subheading {
     width: 430px;
-font-family: "Arial-regular";
-font-size: 15px;
-font-weight: 400;
-line-height: 24px;
-text-align: left;
-color:#4C4C4C;
+    font-family: "Arial-regular";
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color:#4C4C4C;
+}
 
+
+
+
+
+
+
+
+.Our_friends {
+    width: 100%;
+    background-color:#F6F6F6;
+    display: flex;
+    justify-content: center;
+}
+.our_friends-container {
+    width: 1280px;
+    height: 877px;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.pets-content {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    width: 1200px;
+    height: 697px;  
+}
+.pets-heading {
+    margin: 0 0 0 0;
+    width: 400px;
+    height: 90px;
+    font-family: "Georgia-regular";
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: center;
+    color: #545454;
+}
+.slider {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1200px;
+    height: 435px;
+}
+.arrow-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 0 0 0 0;
+    background-color: #F6F6F6;
+    width: 52px;
+    height: 52px;
+    border-radius: 100px;
+    border: 2px solid #F1CDB3;
+    position: relative;
+}
+.arrow-button:hover {    
+    background-color:#FDDCC4;
+    transition: background-color 0.2s ease-in-out;
+}
+.card {
+    text-decoration: none;
+    background-color:#FAFAFA;
+    display:flex;
+    flex-direction: column;    
+    align-items: center;
+    width: 270px;
+    height: 435px;
+}
+.card-text {
+    color:#545454;
+    font-family: "Georgia-regular";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 22.72px;
+    letter-spacing: 0.06em;
+    text-align: center;
+}
+.Learn_more-text {
+    margin: 0  0 0 0;
+    color:#292929;
+    font-family: "Georgia-regular";
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.1px;
+    letter-spacing: 0.06em;
+
+}
+.learn_more-button {  
+    width: 187px;
+    height: 52px;
+    border: 2px solid #F1CDB3;
+    border-radius: 9px;
+    background-color: #FAFAFA;
+    outline: none;    
+    text-align: center;
+ }
+ .learn_more-button:hover {
+    background-color: antiquewhite;
+    transition: background-color 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.button-primary {
+    width: 261px;
+    height: 52px;
+    padding: 15px 45px 15px 45px;
+    gap: 10px;
+    border-radius: 100px;
+    background-color: #F1CDB3;
+    border: none;
+    text-align: center;
+}
+.primary-text {
+    white-space: nowrap; 
+    width: 171px;
+    margin: 0 0 0 0;
+    display: inline-block;
+        font-family: "Georgia-regular";
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22.1px;
+    letter-spacing: 0.06em;
+    color:#292929;
+}
+.button-primary:active {
+    background-color: #f0c1a0;
+}
+.button-primary:hover {
+    cursor: pointer;
+}
+
+
+
+
+.help {
+    width: 100%;
+    background-color:#FFFFFF;
+    display: flex;
+    justify-content: center;
+}
+.help-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 1280px;
+    height: 611px;
+}
+.help-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    width: 1200px;
+    height: 431px;
+
+}
+.help-heading {
+    margin: 0 0 0 0;
+    font-family: "Georgia-regular";
+    width: 310px;
+    height: 90px;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: center;
+    color: #545454;
+}
+.help-list {
+    margin: 0 0 0 0;
+    padding-left: 0; 
+    gap: 58px 120px;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.pet-food {
+    width:82px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.transportation {
+    width: 150px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.toys {
+    width: 60px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.bowls-and-cups {
+    width: 153px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.shampoos {
+    width: 101px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.vitamins {
+    width: 89px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.medicines{
+    width: 101px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.collars {
+    width: 165px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.sleeping-area {
+    width: 143px;
+    height: 113px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.help-text {
+    white-space: nowrap;
+    font-family: "Georgia-regular";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+    letter-spacing: 0.06em;
+    text-align: center;
+    color: #545454;
+}
+
+
+
+
+
+
+
+.donation {
+    display: flex;
+    justify-content: center;
+    width: 100%;    
+    height: 462px;    
+    background-color: #F6F6F6;
+}
+.donation-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 1280px;
+}
+.donation-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 915px;
+    height: 282px;
+
+}
+.help-dog {
+    width: 505px;
+height: 261px;
+
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 380px;
+    height: 282px;
+}
+.content-heading {
+    margin: 0 0 0 0;
+    width: 300px;
+    font-family: "Georgia-regular";
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#545454;
+}
+.content-subheading {
+    margin: 0 0 0 0;
+    font-family: Georgia;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 16.5px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#545454;
+}
+.bank-card {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #F1CDB3;
+    width: 349px;
+    height: 43px;
+    top: 147px;
+    padding: 10px 15px 10px 15px;
+    border-radius: 9px;
+}
+.bank-number {
+    white-space: nowrap;
+    width: 274px;
+    font-family: "Georgia-regular";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#545454;
+}
+.content-text {
+    margin: 0 0 0 0;
+    font-family: "Arial-regular";
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: left;
+    color:#B2B2B2;
+ }
+
+
+ footer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+    height: 350px;
+    background-image: url(../../assets/img/start-screen-gradient-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+ }
+ .footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 1280px;
+ }
+ .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 1200px;
+    height: 310px;
+ }
+ .contacts {    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 278px;
+    height: 234px;
+ }
+ .locations {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 302px;
+    height: 234px;
+ }
+ .contacts-title {
+    margin: 0 0 0 0;
+    width: 280px;
+    font-family: "Georgia-regular";
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#FFFFFF;
+ }
+ .email {    
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 251px;
+    height: 32px;   
+ }
+ .phone {    
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 239px;
+    height: 32px;
+}
+ .footer-content-text {
+    margin: 0 0 0 0;
+    font-family: "Georgia-regular";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#F1CDB3
+}
+.locations-title{
+    margin: 0 0 0 0;
+    width: 270px;
+    height: 90px;
+    font-family: "Georgia-regular";
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 45.5px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#FFFFFF;
+}
+.marker1 {    
+    text-decoration: none;
+    width: 302px;
+    height: 46px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.marker2 {
+    text-decoration: none;
+    width: 302px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer-locations-text {
+    width: 260px;
+    margin: 0 0 0 0;
+    font-family: "Georgia-regular";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 23px;
+    letter-spacing: 0.06em;
+    text-align: left;
+    color:#F1CDB3
 }
