@@ -127,10 +127,12 @@ body {
 }
 .pets-container {
     width: 1280px;
-    height: 1342px;
+    height: 1262px;
     display: flex;
-    align-items: center;
+    /* align-items: center; */
+    justify-content: space-around;
     margin: 0 auto;
+    padding-top: 80px;
 }
 .pets-content {
     display: flex;
@@ -138,8 +140,7 @@ body {
     flex-direction: column;
     align-items: center;
     width: 1200px;
-    height: 1161px;
-
+    height: 1162px;
 }
 .pets-heading {
     width: 400px;
@@ -150,6 +151,8 @@ body {
     letter-spacing: 0.06em;
     text-align: center;
     color: #545454;
+    margin-top: 0px;
+    margin-bottom: 30px;
 }
 .cards-container {
     display: flex;
@@ -175,6 +178,7 @@ body {
     line-height: 22.72px;
     letter-spacing: 0.06em;
     text-align: center;
+    margin: 30px 0px 30px 0px;
 }
 .Learn_more-text {
     margin: 0  0 0 0;
@@ -186,16 +190,38 @@ body {
     letter-spacing: 0.06em;
 
 }
+div.Learn_more-text {
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    cursor: default;
+    inline-size: 171px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    perspective-origin: 85.5px 11.0469px;
+    transform-origin: 85.5px 11.0469px;
+    width: 171px;
+}
 .learn_more-button {  
     width: 187px;
     height: 52px;
     border: 2px solid #F1CDB3;
-    border-radius: 9px;
+    border-radius: 100px;
     background-color: #FAFAFA;
     outline: none;    
     text-align: center;
  }
- .learn_more-button:hover {
+ div.learn_more-button {
+    margin: 0em;
+    padding-block: 12px;
+    padding-inline: 6px;
+    appearance: auto;
+    box-sizing: border-box;
+    font-family: Arial;
+    unicode-bidi: normal;
+ }
+.learn_more-button:hover {
     background-color: antiquewhite;
     transition: background-color 0.3s ease-in-out;
     cursor: pointer;
@@ -298,7 +324,7 @@ footer {
  .footer-content {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    /* align-items: center; */
     flex-wrap: nowrap;
     width: 1200px;
     height: 310px;
@@ -310,6 +336,7 @@ footer {
     align-items: flex-start;
     width: 278px;
     height: 234px;
+    padding-top: 16px;
  }
  .locations {
     display: flex;
@@ -318,6 +345,7 @@ footer {
     align-items: flex-start;
     width: 302px;
     height: 234px;
+    padding-top: 16px;
  }
  .contacts-title {
     margin: 0 0 0 0;
