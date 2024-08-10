@@ -512,3 +512,12 @@ footer {
         width: 100%;
     }
 }
+
+@media screen and (max-width: 447px) {
+    .card {
+        margin: 0 0;
+    }
+    .cards-container {
+        padding: 0 0;
+    }
+}
