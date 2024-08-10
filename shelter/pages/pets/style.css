@@ -442,13 +442,41 @@ footer {
     .contacts {
         margin-right: 10px;
         margin-bottom: 65px;
+        padding-top: 0;
     }
     .locations {
         margin-left: 10px;
         margin-bottom: 65px;
+        padding-top: 0;
     }
     .footer-content > img {
         margin: 0 auto;
+    }
+    .header-container {
+        padding: 0 30px;
+    }
+    .our_friends {
+        height: 1733px;
+    }
+    .pets-container {
+        height: 1603px;
+        padding-top: 60px;
+        padding-bottom: 70px;
+    }
+    .pets-content {
+        height: 1577px;
+        padding-top: 20px;
+        padding-bottom: 6px;
+        justify-content: normal;
+    }
+    .cards-container {
+        height: 1365px;
+        padding: 0 94px;
+        align-content: space-between;
+        margin-bottom:40px;
+    }
+    .footer-container {
+        padding: 30px 64px 0 64px;
     }
 }
 
