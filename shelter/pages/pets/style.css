@@ -113,7 +113,9 @@ body {
     padding-bottom: 4px;
     border-bottom: solid 3px #F1CDB3;      
 }
-
+.burber-menu-button {
+    display: none;
+}
 
 
 
@@ -522,6 +524,18 @@ footer {
 @media screen and (max-width: 447px) {
     .header-container {
         padding: 0 20px;
+    }
+    .burger-menu-button {
+        width: 30px;
+        height: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .burger-menu-button-line {
+        width: 30px;
+        height: 2px;
+        background-color: #000000;
     }
     .card {
         margin: 0 0;
