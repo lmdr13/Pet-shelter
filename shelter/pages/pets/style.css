@@ -438,6 +438,7 @@ footer {
     }
     .footer-content {
         flex-wrap: wrap;
+        justify-content: space-around;
     }
     .contacts {
         margin-right: 10px;
@@ -477,7 +478,7 @@ footer {
         margin-bottom:40px;
     }
     .footer-container {
-        padding: 30px 64px 0 64px;
+        padding: 30px 39px 0 39px;
     }
 }
 
@@ -491,5 +492,4 @@ footer {
     .card:nth-child(n+4) {
         display: none;
     }
-    
 }
