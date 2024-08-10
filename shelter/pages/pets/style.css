@@ -486,10 +486,17 @@ footer {
     .header-list {
         display: none;
     }
+    .pets-content {
+        padding: 0 10px;
+    }
     .card {
         margin: 0 25px;
     }
     .card:nth-child(n+4) {
         display: none;
+    }
+    .navigation {
+        max-width: 340px;
+        width: 100%;
     }
 }
