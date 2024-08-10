@@ -482,13 +482,13 @@ footer {
     }
 }
 
-@media screen and (max-width: 644px) {
+@media screen and (max-width: 654px) {
     .header-list {
         display: none;
     }
-}
-
-@media screen and (max-width: 554px) {
+    .card {
+        margin: 0 25px;
+    }
     .card:nth-child(n+4) {
         display: none;
     }
