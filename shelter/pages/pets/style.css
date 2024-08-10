@@ -494,7 +494,7 @@ footer {
     }
 }
 
-@media screen and (max-width: 654px) {
+@media screen and (max-width: 687px) {
     .header-list {
         display: none;
     }
