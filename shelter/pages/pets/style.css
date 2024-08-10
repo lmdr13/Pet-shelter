@@ -157,8 +157,8 @@ body {
 .cards-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    max-width: 1200px;
+    justify-content: space-evenly;
+    max-width: 1280px;
     height: 930px;
 }
 .card {
@@ -432,7 +432,10 @@ footer {
     color:#F1CDB3
 }
 
-@media screen and (max-width: 1095px) {
+@media screen and (max-width: 1230px) {
+    .card {
+        margin: 0 10px;
+    }
     .card:nth-child(n+7) {
         display: none;
     }
@@ -456,29 +459,38 @@ footer {
     .header-container {
         padding: 0 30px;
     }
-    .our_friends {
-        height: 1733px;
-    }
     .pets-container {
-        height: 1603px;
         padding-top: 60px;
         padding-bottom: 70px;
     }
     .pets-content {
-        height: 1577px;
         padding-top: 20px;
         padding-bottom: 6px;
         justify-content: normal;
     }
     .cards-container {
-        height: 1365px;
-        padding: 0 54px;
         align-content: space-between;
         justify-content: space-evenly;
         margin-bottom:40px;
+        padding: 0 54px;
     }
     .footer-container {
         padding: 30px 39px 0 39px;
+    }
+}
+
+@media screen and (max-width: 977px) {
+    .our_friends {
+        height: 1733px;
+    }
+    .pets-container {
+        height: 1603px;
+    }
+    .pets-content {
+        height: 1577px;
+    }
+    .cards-container {
+        height: 1365px;
     }
 }
 
