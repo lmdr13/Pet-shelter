@@ -498,8 +498,14 @@ footer {
     .header-list {
         display: none;
     }
+    .our_friends {
+        height: 1649px;
+    }
     .pets-content {
         padding: 0 10px;
+    }
+    .pets-heading {
+        margin-bottom: 42px;
     }
     .card {
         margin: 0 25px;
@@ -514,10 +520,50 @@ footer {
 }
 
 @media screen and (max-width: 447px) {
+    .header-container {
+        padding: 0 20px;
+    }
     .card {
         margin: 0 0;
     }
     .cards-container {
         padding: 0 0;
+    }
+    .pets-container {
+        padding: 42px 10px;
+        padding-bottom: 0px;
+    }
+    .pets-heading {
+        width: 300px;
+        font-size: 25px;
+        line-height: 32.5px;
+        text-align: center;
+    }
+    .footer-container {
+        padding: 30px 10px 0 10px;
+    }
+    .contacts,
+    .locations {
+        margin: 0;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+    .contacts {
+        height: 208px;
+    }
+    .locations {
+        width: 300px;
+        height: 222px;
+    }
+    .contacts-title,
+    .locations-title {
+        font-size: 25px;
+        line-height: 32.5px;
+        text-align: center;
+        height: auto;
+    }
+    .footer-content > img {
+        width: 260px;
+        height: 269px;
     }
 }
