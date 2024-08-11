@@ -1010,3 +1010,42 @@ div.Learn_more-text {
         display: none;
     }
 }
+
+@media screen and (max-width: 609px) {
+    .footer,
+    .footer-container {
+        height: 809px;
+    }
+    .footer-content {
+        height: 779px;
+        margin-top: 0;
+    }
+    .footer-content > img {
+        width: 260px;
+        height: 269px;
+        margin-top: 15px;
+    }
+    .contacts,
+    .locations {
+        margin: 0;
+        align-items: center;
+        margin-bottom: 24px;
+    }
+    .contacts {
+        align-items: center;
+        height: 208px;
+    }
+    .locations {
+        height: 222px;
+    }
+    .contacts-title,
+    .locations-title {
+        font-size: 25px;
+        line-height: 32px;
+        letter-spacing: 0.06em;
+        text-align: center;
+    }
+    .marker1 {
+        margin-bottom: 30px;
+    }
+}
