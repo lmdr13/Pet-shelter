@@ -882,3 +882,20 @@ div.Learn_more-text {
         margin: 0 10px;
     }
 }
+
+@media screen and (max-width: 899px) {
+    .footer,
+    .footer-container,
+    .footer-content {
+        height: 639px;
+    }
+    .footer-content {
+        justify-content: space-evenly;
+        justify-items: center;
+        align-items: start;
+        margin-top: 15px;
+    }
+    .footer-content > img {
+        margin-top: 64px;
+    }
+}
