@@ -20,7 +20,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;    
-    width: 1200px;
+    max-width: 1200px;
     height: 120px;
     padding-left: 40px;
     padding-right: 40px;
@@ -35,7 +35,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between; 
-    width: 1200px;
+    width: 100%;
     height: 60px;
 }
 .logo {
@@ -75,7 +75,7 @@ body {
 .header-list {
     width: 443px;
     height: 27px;
-    margin: 0 0 0 0;
+    margin: 0 0 0 10px;
     padding-left: 0;
     gap: 10px;
     display: flex;
@@ -113,7 +113,9 @@ body {
     padding-bottom: 4px;
     border-bottom: solid 3px #F1CDB3;      
 }
-
+.burber-menu-button {
+    display: none;
+}
 
 
 
@@ -126,23 +128,24 @@ body {
     background-color:#F6F6F6;
 }
 .pets-container {
-    width: 1280px;
-    height: 1342px;
+    max-width: 1280px;
+    height: 1262px;
     display: flex;
-    align-items: center;
+    /* align-items: center; */
+    justify-content: space-around;
     margin: 0 auto;
+    padding-top: 80px;
 }
 .pets-content {
     display: flex;
     justify-content: space-between;
     flex-direction: column;
     align-items: center;
-    width: 1200px;
-    height: 1161px;
-
+    width: 100%;
+    height: 1162px;
 }
 .pets-heading {
-    width: 400px;
+    max-width: 400px;
     font-family: "Georgia-regular";
     font-size: 35px;
     font-weight: 400;
@@ -150,12 +153,14 @@ body {
     letter-spacing: 0.06em;
     text-align: center;
     color: #545454;
+    margin-top: 0px;
+    margin-bottom: 30px;
 }
 .cards-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    width: 1200px;
+    justify-content: space-evenly;
+    max-width: 1280px;
     height: 930px;
 }
 .card {
@@ -175,6 +180,7 @@ body {
     line-height: 22.72px;
     letter-spacing: 0.06em;
     text-align: center;
+    margin: 30px 0px 30px 0px;
 }
 .Learn_more-text {
     margin: 0  0 0 0;
@@ -186,16 +192,38 @@ body {
     letter-spacing: 0.06em;
 
 }
+div.Learn_more-text {
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    cursor: default;
+    inline-size: 171px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    perspective-origin: 85.5px 11.0469px;
+    transform-origin: 85.5px 11.0469px;
+    width: 171px;
+}
 .learn_more-button {  
     width: 187px;
     height: 52px;
     border: 2px solid #F1CDB3;
-    border-radius: 9px;
+    border-radius: 100px;
     background-color: #FAFAFA;
     outline: none;    
     text-align: center;
  }
- .learn_more-button:hover {
+ div.learn_more-button {
+    margin: 0em;
+    padding-block: 12px;
+    padding-inline: 6px;
+    appearance: auto;
+    box-sizing: border-box;
+    font-family: Arial;
+    unicode-bidi: normal;
+ }
+.learn_more-button:hover {
     background-color: antiquewhite;
     transition: background-color 0.3s ease-in-out;
     cursor: pointer;
@@ -277,11 +305,11 @@ body {
 
 
 footer {
-    display: flex;
-    justify-content: center;
+/*     display: flex; */
+/*     justify-content: center; */
     align-items: flex-end;
     width: 100%;
-    height: 350px;
+    min-height: 350px;
     background-image: url(../../assets/img/start-screen-gradient-background.jpg);
     background-repeat: no-repeat;
     background-position: center;
@@ -293,15 +321,17 @@ footer {
     align-items: center;
     flex-direction: column;
     flex-wrap: nowrap;
-    width: 1280px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 40px 0 40px;
  }
  .footer-content {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    /* align-items: center; */
     flex-wrap: nowrap;
-    width: 1200px;
-    height: 310px;
+    width: 100%;
+    min-height: 310px;
  }
  .contacts {    
     display: flex;
@@ -310,6 +340,7 @@ footer {
     align-items: flex-start;
     width: 278px;
     height: 234px;
+    padding-top: 16px;
  }
  .locations {
     display: flex;
@@ -318,6 +349,7 @@ footer {
     align-items: flex-start;
     width: 302px;
     height: 234px;
+    padding-top: 16px;
  }
  .contacts-title {
     margin: 0 0 0 0;
@@ -400,4 +432,152 @@ footer {
     letter-spacing: 0.06em;
     text-align: left;
     color:#F1CDB3
+}
+
+@media screen and (max-width: 1230px) {
+    .card {
+        margin: 0 10px;
+    }
+    .card:nth-child(n+7) {
+        display: none;
+    }
+    .footer-content {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .contacts {
+        margin-right: 10px;
+        margin-bottom: 65px;
+        padding-top: 0;
+    }
+    .locations {
+        margin-left: 10px;
+        margin-bottom: 65px;
+        padding-top: 0;
+    }
+    .footer-content > img {
+        margin: 0 auto;
+    }
+    .header-container {
+        padding: 0 30px;
+    }
+    .pets-container {
+        padding-top: 60px;
+        padding-bottom: 70px;
+    }
+    .pets-content {
+        padding-top: 20px;
+        padding-bottom: 6px;
+        justify-content: normal;
+    }
+    .cards-container {
+        align-content: space-between;
+        justify-content: space-evenly;
+        margin-bottom:40px;
+        padding: 0 54px;
+    }
+    .footer-container {
+        padding: 30px 39px 0 39px;
+    }
+}
+
+@media screen and (max-width: 977px) {
+    .our_friends {
+        height: 1733px;
+    }
+    .pets-container {
+        height: 1603px;
+    }
+    .pets-content {
+        height: 1577px;
+    }
+    .cards-container {
+        height: 1365px;
+    }
+}
+
+@media screen and (max-width: 687px) {
+    .header-list {
+        display: none;
+    }
+    .our_friends {
+        height: 1649px;
+    }
+    .pets-content {
+        padding: 0 10px;
+    }
+    .pets-heading {
+        margin-bottom: 42px;
+    }
+    .card {
+        margin: 0 25px;
+    }
+    .card:nth-child(n+4) {
+        display: none;
+    }
+    .navigation {
+        max-width: 340px;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 447px) {
+    .header-container {
+        padding: 0 20px;
+    }
+    .burger-menu-button {
+        width: 30px;
+        height: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .burger-menu-button-line {
+        width: 30px;
+        height: 2px;
+        background-color: #000000;
+    }
+    .card {
+        margin: 0 0;
+    }
+    .cards-container {
+        padding: 0 0;
+    }
+    .pets-container {
+        padding: 42px 10px;
+        padding-bottom: 0px;
+    }
+    .pets-heading {
+        width: 300px;
+        font-size: 25px;
+        line-height: 32.5px;
+        text-align: center;
+    }
+    .footer-container {
+        padding: 30px 10px 0 10px;
+    }
+    .contacts,
+    .locations {
+        margin: 0;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+    .contacts {
+        height: 208px;
+    }
+    .locations {
+        width: 300px;
+        height: 222px;
+    }
+    .contacts-title,
+    .locations-title {
+        font-size: 25px;
+        line-height: 32.5px;
+        text-align: center;
+        height: auto;
+    }
+    .footer-content > img {
+        width: 260px;
+        height: 269px;
+    }
 }
