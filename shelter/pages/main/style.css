@@ -933,3 +933,52 @@ div.Learn_more-text {
         height: 1115px;
     }
 }
+
+@media screen and (max-width: 707px) {
+    .Not_only {
+        height: 823px;
+    }
+    .Not_only-screen {
+        height: 688px;
+        padding-top: 135px;
+        align-items: start;
+    }
+    .Not_only-content {
+        align-items: center;
+        height: 310px;
+    }
+    .bigText-size {
+        width: 300px;
+        height: auto;
+        position: static;
+        margin-top:15px;
+    }
+    .Not_only-text {
+        margin: 0;
+        width: 240px;
+        height: 64px;
+        padding: 0 30px;
+        font-size: 25px;
+        line-height: 32px;
+        letter-spacing: 0.06em;
+        text-align: center;
+    }
+    .smallText-size {
+        width: 300px;
+        height: auto;
+        position: static;
+    }
+    .Not_only-subtext {
+        margin: 0;
+        text-align: center;
+    }
+    .Not_only-button {
+        position: static;
+    }
+    .Not_only-puppy {
+        width: 260px;
+        height: 272px;
+        margin-left: 40px;
+        margin-top: 105px;
+    }
+}
