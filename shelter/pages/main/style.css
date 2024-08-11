@@ -904,6 +904,10 @@ div.Learn_more-text {
     .footer-content > img {
         margin-top: 66px;
     }
+    .contacts,
+    .locations {
+        margin: 0 5px;
+    }
 }
 
 @media screen and (max-width: 824px) {
@@ -917,6 +921,6 @@ div.Learn_more-text {
     }
     .about-text-content {
         margin-top: 0;
-        margin-left: 0;
+        margin-right: 15px;
     }
 }
