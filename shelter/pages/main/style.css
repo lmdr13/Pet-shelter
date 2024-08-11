@@ -832,6 +832,12 @@ div.Learn_more-text {
     .card:nth-child(n+4) {
         display: none;
     }
+    .arrow-button:first-child {
+        margin-right: -29px;
+    }
+    .arrow-button:last-child {
+        margin-left: -29px;
+    }
 }
 
 @media screen and (max-width: 1045px) {
@@ -893,10 +899,10 @@ div.Learn_more-text {
         justify-content: space-evenly;
         justify-items: center;
         align-items: start;
-        margin-top: 15px;
+        margin-top: 13px;
     }
     .footer-content > img {
-        margin-top: 64px;
+        margin-top: 66px;
     }
 }
 
