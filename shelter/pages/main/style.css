@@ -114,14 +114,16 @@ body {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+    display: flex;
+    justify-content: center;
 }
 .Not_only-screen{
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    position: relative;
+    /* position: relative; */
     margin: 0 auto;
-    padding-top: 90px;
+    padding: 90px 40px 0 40px;
     max-width: 1200px;
     width: 100%;
     height: 728px;
@@ -798,4 +800,24 @@ div.Learn_more-text {
     letter-spacing: 0.06em;
     text-align: left;
     color:#F1CDB3
+}
+
+@media screen and (max-width: 1144px) {
+    .Not_only {
+        height: 1165px;
+    }
+    .Not_only-screen {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 99px;
+    }
+    .Not_only-button {
+        margin: 0 auto;
+    }
+    .Not_only-puppy {
+        margin-top: 152px;
+        margin-left: 140px;
+        width: 569px;
+        height: 593px;
+    }
 }
