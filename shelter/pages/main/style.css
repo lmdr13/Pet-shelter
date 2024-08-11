@@ -169,9 +169,8 @@ body {
     height: 322px;
 }
 .Not_only-puppy {
-   position: absolute;
-   top: 180px;
-   left: 502px;
+    margin-top: 180px;
+    margin-left: 40px;
 }
 .Not_only-button {
     display: flex;
