@@ -1049,3 +1049,46 @@ div.Learn_more-text {
         margin-bottom: 30px;
     }
 }
+
+@media screen and (max-width: 529px) {
+    .About,
+    .about-container {
+        height: 974px;
+    }
+    .about-container {
+        padding: 42px 0 0 0;
+    }
+    .about-content {
+        height: 890px;
+    }
+    .about-content > img {
+        width: 260px;
+        height: 353.6px; 
+    }
+    .about-text-content {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        padding: 0 25px;
+    }
+    h3.about-heading {
+        /* width: 260px; */
+        min-width: 260px;
+        height: 64px;
+        font-size: 25px;
+        line-height: 32px;
+        text-align: center;
+        padding: 0 20px;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+    }
+    .subheading {
+        min-width: auto;
+        padding: 0 20px;
+        text-align: justify;
+        margin-top: 15px;
+        margin-bottom: 7px;
+    }
+}
