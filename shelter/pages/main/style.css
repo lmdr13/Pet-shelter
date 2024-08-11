@@ -248,6 +248,7 @@ body {
 .about-text-content {
     /* padding-left: 120px; */
     margin-top: 14px;
+    margin-left: 15px;
 }
 .about-text-content > h3 {
     margin-top: 0px;
@@ -287,6 +288,7 @@ body {
     /* justify-content: center; */
     align-items: center;
     flex-direction: column;
+    padding: 0 20px;
 }
 .pets-content {
     display: flex;
