@@ -596,7 +596,7 @@ div.Learn_more-text {
     flex-direction: column;
     max-width: 1280px;
     width: 100%;
-    padding: 80px 10px 0 10px;
+    padding: 80px 10px 100px 10px;
 }
 .donation-content {
     display: flex;
@@ -605,7 +605,7 @@ div.Learn_more-text {
     max-width: 915px;
     width: 100%;
     height: 282px;
-    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
 }
 .help-dog {
     width: 505px;
@@ -831,5 +831,21 @@ div.Learn_more-text {
 @media screen and (max-width: 1134px) {
     .card:nth-child(n+4) {
         display: none;
+    }
+}
+
+@media screen and (max-width: 914px) {
+    .donation,
+    .donation-container {
+        height: 783px;
+    }
+    .donation-content {
+        height: 603px;
+        justify-content: center;
+        align-items: start;
+        align-content: space-between; 
+    }
+    .content {
+        margin: 0 10px;
     }
 }
