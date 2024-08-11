@@ -924,3 +924,12 @@ div.Learn_more-text {
         margin-right: 15px;
     }
 }
+
+@media screen and (max-width: 752px) {
+    .card:nth-child(n+3) {
+        display: none;
+    }
+    .help {
+        height: 1115px;
+    }
+}
