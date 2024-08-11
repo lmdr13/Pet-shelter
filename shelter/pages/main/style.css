@@ -290,7 +290,7 @@ body {
     /* justify-content: center; */
     align-items: center;
     flex-direction: column;
-    padding: 0 20px;
+    padding: 0 30px;
 }
 .pets-content {
     display: flex;
@@ -825,5 +825,11 @@ div.Learn_more-text {
         margin-left: 140px;
         width: 569px;
         height: 593px;
+    }
+}
+
+@media screen and (max-width: 1134px) {
+    .card:nth-child(n+4) {
+        display: none;
     }
 }
