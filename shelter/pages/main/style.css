@@ -809,7 +809,7 @@ div.Learn_more-text {
     .Not_only-screen {
         flex-wrap: wrap;
         justify-content: center;
-        padding-top: 99px;
+        padding: 99px 0 0 0;
     }
     .Not_only-button {
         margin: 0 auto;
