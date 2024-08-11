@@ -68,6 +68,9 @@ body {
     letter-spacing: 0.1em;
     text-align: left;
 }
+.burger-menu-button{
+    display: none;
+}
 .header-list {
     max-width: 443px;
     width: 100%;
@@ -980,5 +983,30 @@ div.Learn_more-text {
         height: 272px;
         margin-left: 40px;
         margin-top: 105px;
+    }
+}
+
+@media screen and (max-width: 690px) {
+    .header-container {
+        padding: 30px 20px 0 20px;
+    }
+    .logo {
+        margin-right: 0;
+    }
+    .burger-menu-button {
+        /* margin-top: 19px; */
+        width: 30px;
+        height: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .burger-menu-button-line {
+        width: 30px;
+        height: 2px;
+        background-color: #f2cdb3;
+    }
+    .header-list {
+        display: none;
     }
 }
