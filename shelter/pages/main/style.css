@@ -223,7 +223,7 @@ body {
     display: flex;
     justify-content: space-evenly;
     align-items: center; 
-    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
 }
 
 .about-container {
@@ -897,5 +897,20 @@ div.Learn_more-text {
     }
     .footer-content > img {
         margin-top: 64px;
+    }
+}
+
+@media screen and (max-width: 824px) {
+    .About,
+    .about-container {
+        height: 1048px;
+    }
+    .about-content {
+        height: 868px;
+        align-content: space-between;
+    }
+    .about-text-content {
+        margin-top: 0;
+        margin-left: 0;
     }
 }
