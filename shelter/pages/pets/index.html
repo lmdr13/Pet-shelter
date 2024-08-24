@@ -9,6 +9,46 @@
     <script src="./script.js"></script>
 </head>
 <body>
+    <div class="popup hidden" id="popup">
+        <div class="popup-content"> 
+                       
+            <div class="popup-pets">
+                <img class="popup-img">                
+                <div class="popup-pets-content">                    
+                    <h3 class="popup-h3"></h3>
+                    <h4 class="popup-h4"></h4>
+                    <p class="popup-t"></p>
+                    <ul class="popup-list">
+                        <li class="li">
+                            <span class="span-li">
+                                <h5 class="popup-li-h5">Age: </h5>
+                                <h5 class="popup-li-h5-white1"></h5>
+                            </span>
+                        </li>
+                        <li class="li">
+                            <span class="span-li">
+                                <h5 class="popup-li-h5">Inoculations:</h5>
+                                <h5 class="popup-li-h5-white2"></h5>
+                            </span>
+                        </li>
+                        <li class="li">
+                            <span class="span-li">
+                                <h5 class="popup-li-h5">Diseases:</h5>
+                                <h5 class="popup-li-h5-white3"></h5>
+                            </span>
+                        </li>
+                        <li class="li">
+                            <span class="span-li">
+                                <h5 class="popup-li-h5">Parasites: </h5>
+                                <h5 class="popup-li-h5-white4"></h5>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <img src ="/assets/img/modal_close_button.svg" class="exit">
+        </div>
+    </div>
     <header class="header">
         <div class="header-container">
             <div class="header-content">
@@ -49,62 +89,64 @@
                     are looking for a house</h3>
                 
                     <div class="cards-container">
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-katrine.png" alt="Gray cat with brown eyes on white background">
-                            <h4 class="card-text">Katrine</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        
+                        <a class="card" id ="card Katrine" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-katrine.png" id ="img Katrine" alt="Gray cat with brown eyes on white background">
+                            <h4 class="card-text" id ="text Katrine">Katrine</h4>
+                            <div class="learn_more-button" id ="button Katrine">
+                                <div class="Learn_more-text" id ="button-text Katrine">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-jennifer.png" alt="White puppy dog with light brown ears on white background">
-                            <h4 class="card-text">Jennifer</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Jennifer" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-jennifer.png" id ="img Jennifer" alt="White puppy dog with light brown ears on white background">
+                            <h4 class="card-text" id ="text Jennifer">Jennifer</h4>
+                            <div class="learn_more-button" id ="button Jennifer">
+                                <div class="Learn_more-text" id ="button-text Jennifer">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-woody.png" alt="Light brown dog">
-                            <h4 class="card-text">Woody</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Woody" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-woody.png" id ="img Woody" alt="Light brown dog">
+                            <h4 class="card-text" id ="text Woody">Woody</h4>
+                            <div class="learn_more-button" id ="button Woody">
+                                <div class="Learn_more-text" id ="button-text Woody">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-sophia.png" alt="A pet">
-                            <h4 class="card-text">Sophia</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Sophia" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-sophia.png" id ="img Sophia" alt="A pet">
+                            <h4 class="card-text" id ="text Sophia">Sophia</h4>
+                            <div class="learn_more-button" id ="button Sophia">
+                                <div class="Learn_more-text" id ="button-text Sophia">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-timmy.png" alt="A cat">
-                            <h4 class="card-text">Timmy</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Timmy" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-timmy.png" id ="img Timmy" alt="A cat">
+                            <h4 class="card-text" id ="text Timmy">Timmy</h4>
+                            <div class="learn_more-button" id ="button Timmy">
+                                <div class="Learn_more-text" id ="button-text Timmy">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-charly.png" alt="A dog">
-                            <h4 class="card-text">Charly</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Charly" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-charly.png" id ="img Charly" alt="A dog">
+                            <h4 class="card-text" id ="text Charly">Charly</h4>
+                            <div class="learn_more-button" id ="button Charly">
+                                <div class="Learn_more-text" id ="button-text Charly">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-scarlet.png" alt="A dog">
-                            <h4 class="card-text">Scarlet</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Scarlet" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-scarlet.png" id ="img Scarlet" alt="A dog">
+                            <h4 class="card-text" id ="text Scarlet">Scarlet</h4>
+                            <div class="learn_more-button" id ="button Scarlet">
+                                <div class="Learn_more-text" id ="button-text Scarlet">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" href="#">
-                            <img src="../../assets/img/pets-freddie.png" alt="A cat">
-                            <h4 class="card-text">Freddie</h4>
-                            <div class="learn_more-button">
-                                <div class="Learn_more-text">Learn more</div>
+                        <a class="card" id ="card Freddie" href="javascript:void(0);">
+                            <img src="../../assets/img/pets-freddie.png" id ="img Freddie" alt="A cat">
+                            <h4 class="card-text" id ="text Freddie">Freddie</h4>
+                            <div class="learn_more-button" id ="button Freddie">
+                                <div class="Learn_more-text" id ="button-text Freddie">Learn more</div>
                             </div>
-                        </a>                        
+                        </a>
+                                                
                     </div>
                     <nav class="navigation">
                         <button class="button-paginator-disabled">
@@ -127,7 +169,9 @@
                     </nav>
             </div>
         </div>
+        
     </section>
+    
     <footer class="footer" id="footer">
         <div class="footer-container">
             <div class="footer-content">
@@ -161,5 +205,8 @@
             </div>
         </div>
     </footer>
+    <script src="./popup.js"></script>
 </body>
+
+
 </html>
