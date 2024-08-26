@@ -6,9 +6,8 @@
     <title>Document</title>    
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="../../assets/img/icons8-favicon-48.png" type="image/x-icon">
-    <script src="./script.js"></script>
 </head>
-<body>
+<body id="body">
     <div class="popup hidden" id="popup">
         <div class="popup-content"> 
                        
@@ -49,6 +48,27 @@
             <img src ="/assets/img/modal_close_button.svg" class="exit">
         </div>
     </div>
+
+    <div id="main-nav" class="main-nav menu-hidden">                    
+        <ul class="menu-header-list">
+            <li class="header-item">
+                <a href="../../pages/main/index.html" class="menu-header-link">About the shelter</a>
+            </li>
+
+            <li class="header-item">
+                <h4 class="menu-header-link-second-child">Our pets</h4>
+            </li>
+            
+            <li class="header-item">
+                <a href="../../pages/main/index.html#help" class="menu-header-link">Help the shelter</a>
+            </li>
+
+            <li class="header-item">
+                <a href="#footer" class="menu-header-link" >Contacts</a>
+            </li>
+        </ul>
+      </div>
+      
     <header class="header">
         <div class="header-container">
             <div class="header-content">
@@ -57,11 +77,12 @@
                     <h2 class="logo-subtext">Shelter for pets in Boston</h2>
                 </a>
                 
-                    <div class="burger-menu-button">
-                        <div class="burger-menu-button-line"></div>
-                        <div class="burger-menu-button-line"></div>
-                        <div class="burger-menu-button-line"></div>
-                    </div>
+                
+                <div class="burger-menu-button" id="burger-menu-icon">
+                    <div class="burger-menu-button-line"></div>
+                    <div class="burger-menu-button-line"></div>
+                    <div class="burger-menu-button-line"></div>
+                </div>  
                     <ul class="header-list">
                         <li class="header-item">
                             <a href="../../pages/main/index.html" class="header-link">About the shelter</a>
@@ -206,6 +227,7 @@
         </div>
     </footer>
     <script src="./popup.js"></script>
+    <script src="./menu.js"></script>
 </body>
 
 

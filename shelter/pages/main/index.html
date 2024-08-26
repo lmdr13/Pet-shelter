@@ -6,7 +6,6 @@
     <title>Document</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="../../assets/img/icons8-favicon-48.png" type="image/x-icon">
-    <script src="./script.js"></script>
 </head>
 <body>
     <div class="popup hidden" id="popup">
@@ -49,6 +48,25 @@
             <img src ="/assets/img/modal_close_button.svg" class="exit">
         </div>
     </div>
+    <div id="main-nav" class="main-nav menu-hidden">                    
+        <ul class="menu-header-list">
+            <li class="header-item">
+                <h4 href="../../pages/main/index.html" class="menu-header-link-first-child">About the shelter</h4>
+            </li>
+
+            <li class="header-item">
+                <a href="../../pages/pets/index.html" class="menu-header-link">Our pets</a>
+            </li>
+            
+            <li class="header-item">
+                <a href="../../pages/main/index.html#help" class="menu-header-link">Help the shelter</a>
+            </li>
+
+            <li class="header-item">
+                <a href="#footer" class="menu-header-link" >Contacts</a>
+            </li>
+        </ul>
+      </div>
     <header class="header">
         <div class="header-container">
             <a class="logo" href="#">
@@ -56,11 +74,11 @@
                 <h2 class="logo-subtext">Shelter for pets in Boston</h2>
             </a>
 
-            <div class="burger-menu-button">
+            <div class="burger-menu-button" id="burger-menu-icon">
                 <div class="burger-menu-button-line"></div>
                 <div class="burger-menu-button-line"></div>
                 <div class="burger-menu-button-line"></div>
-            </div>
+            </div>  
                 <ul class="header-list">
                     <li class="header-item">
                         <h4 class="header-link-first-child">About the shelter</h4>
@@ -246,6 +264,7 @@
             </div>
         </div>
     </footer>
+    <script src="./menu.js"></script>
     <script src="./popup.js"></script>
 </body>
 </html>

@@ -90,7 +90,6 @@ const pets = [
 ];
 const card = document.querySelectorAll('.card');
 const popup = document.getElementById('popup');
-console.log(pets);
 function noflow () {
     document.body.style.overflow = "hidden";
   }
@@ -192,4 +191,4 @@ popup.addEventListener('click' , (event) => {
         popup.classList.toggle('hidden');
         haveflow();
       }
-  });
+  }); 
