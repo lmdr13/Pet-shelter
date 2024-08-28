@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="../../assets/img/icons8-favicon-48.png" type="image/x-icon">
 </head>
-<body id="body">
+<body id="body" class="noscroll">
     <div class="popup hidden" id="popup">
         <div class="popup-content"> 
                        
@@ -111,56 +111,56 @@
                 
                     <div class="cards-container">
                         
-                        <a class="card" id ="card Katrine" href="javascript:void(0);">
+                        <a class="card one" id ="card Katrine" href="javascript:void(0);">
                             <img src="../../assets/img/pets-katrine.png" id ="img Katrine" alt="Gray cat with brown eyes on white background">
                             <h4 class="card-text" id ="text Katrine">Katrine</h4>
                             <div class="learn_more-button" id ="button Katrine">
                                 <div class="Learn_more-text" id ="button-text Katrine">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Jennifer" href="javascript:void(0);">
+                        <a class="card two" id ="card Jennifer" href="javascript:void(0);">
                             <img src="../../assets/img/pets-jennifer.png" id ="img Jennifer" alt="White puppy dog with light brown ears on white background">
                             <h4 class="card-text" id ="text Jennifer">Jennifer</h4>
                             <div class="learn_more-button" id ="button Jennifer">
                                 <div class="Learn_more-text" id ="button-text Jennifer">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Woody" href="javascript:void(0);">
+                        <a class="card three" id ="card Woody" href="javascript:void(0);">
                             <img src="../../assets/img/pets-woody.png" id ="img Woody" alt="Light brown dog">
                             <h4 class="card-text" id ="text Woody">Woody</h4>
                             <div class="learn_more-button" id ="button Woody">
                                 <div class="Learn_more-text" id ="button-text Woody">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Sophia" href="javascript:void(0);">
+                        <a class="card four" id ="card Sophia" href="javascript:void(0);">
                             <img src="../../assets/img/pets-sophia.png" id ="img Sophia" alt="A pet">
                             <h4 class="card-text" id ="text Sophia">Sophia</h4>
                             <div class="learn_more-button" id ="button Sophia">
                                 <div class="Learn_more-text" id ="button-text Sophia">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Timmy" href="javascript:void(0);">
+                        <a class="card five" id ="card Timmy" href="javascript:void(0);">
                             <img src="../../assets/img/pets-timmy.png" id ="img Timmy" alt="A cat">
                             <h4 class="card-text" id ="text Timmy">Timmy</h4>
                             <div class="learn_more-button" id ="button Timmy">
                                 <div class="Learn_more-text" id ="button-text Timmy">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Charly" href="javascript:void(0);">
+                        <a class="card six" id ="card Charly" href="javascript:void(0);">
                             <img src="../../assets/img/pets-charly.png" id ="img Charly" alt="A dog">
                             <h4 class="card-text" id ="text Charly">Charly</h4>
                             <div class="learn_more-button" id ="button Charly">
                                 <div class="Learn_more-text" id ="button-text Charly">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Scarlet" href="javascript:void(0);">
+                        <a class="card seven" id ="card Scarlet" href="javascript:void(0);">
                             <img src="../../assets/img/pets-scarlet.png" id ="img Scarlet" alt="A dog">
                             <h4 class="card-text" id ="text Scarlet">Scarlet</h4>
                             <div class="learn_more-button" id ="button Scarlet">
                                 <div class="Learn_more-text" id ="button-text Scarlet">Learn more</div>
                             </div>
                         </a>
-                        <a class="card" id ="card Freddie" href="javascript:void(0);">
+                        <a class="card eight" id ="card Freddie" href="javascript:void(0);">
                             <img src="../../assets/img/pets-freddie.png" id ="img Freddie" alt="A cat">
                             <h4 class="card-text" id ="text Freddie">Freddie</h4>
                             <div class="learn_more-button" id ="button Freddie">
@@ -170,22 +170,22 @@
                                                 
                     </div>
                     <nav class="navigation">
-                        <button class="button-paginator-disabled">
-                            <img src="../../assets/img/dleft.svg" alt="double left pointing angle">
+                        <button class="button-paginator-disabled" id="double-left_btn">
+                            <img src="../../assets/img/dleft_inactive.svg" alt="double left pointing angle" id="double-left_btn_img">
                         </button>
-                        <button class="button-paginator-disabled">
-                            <img src="../../assets/img/left.svg" alt="left pointing angle">
+                        <button class="button-paginator-disabled" id="left_btn">
+                            <img src="../../assets/img/left_inactive.svg" alt="left pointing angle" id="left_btn_img">
                         </button>                            
                         <div class="button-paginator-number">
                             <div class="number">
                                 1
                             </div>
                         </div>
-                        <button class="button-paginator">
-                            <img src="../../assets/img/right.svg" alt="right pointing angle">
+                        <button class="button-paginator" id="right_btn">
+                            <img src="../../assets/img/right.svg" alt="right pointing angle" id="right_btn_img">
                         </button>
-                        <button class="button-paginator">
-                            <img src="../../assets/img/dright.svg" alt="double right pointing angle">
+                        <button class="button-paginator" id="double_right_btn">
+                            <img src="../../assets/img/dright.svg" alt="double right pointing angle" id="double_right_btn_img">
                         </button>
                     </nav>
             </div>
@@ -228,6 +228,7 @@
     </footer>
     <script src="./popup.js"></script>
     <script src="./menu.js"></script>
+    <script src="./pagination.js" type="module"></script>
 </body>
 
 
