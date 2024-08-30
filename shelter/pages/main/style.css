@@ -70,6 +70,7 @@ body {
 }
 .burger-menu-button{
     display: none;
+    transition: transform 0.3s ease;
 }
 .header-list {
     max-width: 443px;
@@ -1009,6 +1010,19 @@ div.Learn_more-text {
     height: 100%;    
     position: fixed;
     background-color: rgba(41, 41, 41, 0.6);
+    z-index: 3;
+}
+.main-nav-icon{
+display: flex;
+position: absolute;
+right: 20px;
+top: 50px;
+width: 30px;
+height: 22px;
+cursor: pointer;
+flex-direction: column;
+justify-content: space-between;
+transition: transform 0.3s ease;
 }
 .menu-header-list {
     list-style: none;
