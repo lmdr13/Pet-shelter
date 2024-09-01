@@ -337,7 +337,55 @@ body {
     max-width: calc(100% - 90px*2);
     width: 100%; 
     overflow-x: hidden;
+    transition: right 1s ease-in-out ;
+    height: 100%;
 }
+/* .show_cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    transition: right 1s ease-in-out ;
+} */
+.cards_mid {
+    right: 0;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.cards_right {
+    position: absolute;
+    width: 100%;
+    right: -100%;
+    display: flex;
+    justify-content: space-around;
+}
+.cards_left {
+    right: 100%;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.transition_mid{
+    right: 0;
+    transition: right 1s ease-in-out ;
+}
+.transition_left{
+    right: 100%;
+    transition: right 1s ease-in-out ;
+}
+.transition_right {
+    right: -100%;
+    transition: right 1s ease-in-out ;
+}
+/* .transition_mid_left{
+    left: 100%;
+    transition: all 1s ease-in-out ;
+}
+.transition_mid_right {
+    
+} */
 .arrow-button{
     display: flex;
     justify-content: center;
@@ -370,6 +418,9 @@ body {
     width: 270px;
     height: 435px;
 }
+/* .card:nth-child(n+5){
+    display: none;
+} */
 .card-text {
     color:#545454;
     font-family: "Georgia-regular";
@@ -820,7 +871,9 @@ div.Learn_more-text {
     text-align: left;
     color:#F1CDB3
 }
-
+.all_cards {
+    display: none;
+}
 
 
 
@@ -1246,9 +1299,9 @@ div.Learn_more-text {
 }
 
 @media screen and (max-width: 1134px) {
-    .slider-pets {
+    /* .slider-pets {
         max-width: calc(100% - 12px*2);
-    }
+    } */
     .card:nth-child(n+3) {
         display: none;
     }
@@ -1344,13 +1397,13 @@ div.Learn_more-text {
         margin-right: 15px;
     }
 }
-/* @media screen and (max-width: 791px) {
-    
-} */
-@media screen and (max-width: 752px) {
+@media screen and (max-width: 783px) {
     .card:nth-child(n+2) {
         display: none;
     }
+} 
+@media screen and (max-width: 752px) {
+    
     .help {
         height: 1115px;
     }
