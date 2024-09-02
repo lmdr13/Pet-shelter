@@ -11,13 +11,34 @@ let map = new Map([
 let cards_left = [9,10,11];
 let cards_mid = [12,13,14];
 let cards_right = [15,16,17];
+function maxItems() {
+  const body_width = parseInt(
+    window.getComputedStyle(document.body).width.slice(0, -2)
+  );    
+  if (body_width <= 783) return 1;
+  if (body_width <= 1134) return 2;
+  return 3;
+}
+
+window.addEventListener('resize', function(event)  {  
+  for (let i = 0; i < 8; i++){
+    mas[1].children[i].style.display = 'none';
+    for (let j = 0; j < maxItems(); j++){      
+      if (mas[1].children[i].classList.contains(map.get(cards_mid[j]))){
+          mas[1].children[i].style.order = j;
+          mas[1].children[i].style.display = 'flex';
+      }
+    }
+  }
+}
+);
 const left_btn = document.getElementById('left_btn');
 const rigth_btn = document.getElementById('right_btn');
 const cards = document.querySelectorAll('.card');
 function changeHTMLsliderleft(arr){
   for (let i = 0; i < 8; i++){
     mas[2].children[i].style.display = 'none';
-    for (let j = 0; j < 3; j++){      
+    for (let j = 0; j < maxItems(); j++){      
       if (mas[2].children[i].classList.contains(map.get(arr[j]))){
           mas[2].children[i].style.order = j;
           mas[2].children[i].style.display = 'flex';
@@ -29,7 +50,7 @@ function changeHTMLsliderleft(arr){
 function changeHTMLsliderright(arr){
   for (let i = 0; i < 8; i++){
     mas[0].children[i].style.display = 'none';
-    for (let j = 0; j < 3; j++){      
+    for (let j = 0; j < maxItems(); j++){      
       if (mas[0].children[i].classList.contains(map.get(arr[j]))){
           mas[0].children[i].style.order = j;
           mas[0].children[i].style.display = 'flex';
@@ -38,14 +59,7 @@ function changeHTMLsliderright(arr){
   }
   return arr;
 }
-function maxItems() {
-    const body_width = parseInt(
-      window.getComputedStyle(document.body).width.slice(0, -2)
-    );    
-    if (body_width <= 783) return 1;
-    if (body_width <= 1134) return 2;
-    return 3;
-}
+
 function rand(arr) {
   let set = new Set();
   while(set.size<3){
@@ -91,7 +105,7 @@ mas[2].className = 'cards_right';
 
 for (let i = 0; i < 8; i++){
   mas[1].children[i].style.display = 'none';
-  for (let j = 0; j < 3; j++){      
+  for (let j = 0; j < maxItems(); j++){      
     if (mas[1].children[i].classList.contains(map.get(cards_mid[j]))){
         mas[1].children[i].style.order = j;
         mas[1].children[i].style.display = 'flex';

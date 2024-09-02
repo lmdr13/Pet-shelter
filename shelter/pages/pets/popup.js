@@ -96,99 +96,106 @@ function noflow () {
 function haveflow () {
     document.body.style.overflow = "auto";
   }
-function changeHTML(event) {
-  if(event.target.id == 'card Scarlet' || event.target.id == 'img Scarlet' || event.target.id == 'text Scarlet' || event.target.id == 'button Scarlet' || event.target.id == 'button-text Scarlet'){
-    document.querySelector('.popup-h3').innerHTML = pets[3].name;
-    document.querySelector('.popup-h4').innerHTML = pets[3].type + ' - ' + pets[3].breed;
-    document.querySelector('.popup-t').innerHTML = pets[3].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[3].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[3].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[3].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[3].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[3].img);
+  function changeHTML(event) {
+    if(event.target.id == 'card Scarlet' || event.target.id == 'img Scarlet' || event.target.id == 'text Scarlet' || event.target.id == 'button Scarlet' || event.target.id == 'button-text Scarlet'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[3].name;
+      document.querySelector('.popup-h4').innerHTML = pets[3].type + ' - ' + pets[3].breed;
+      document.querySelector('.popup-t').innerHTML = pets[3].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[3].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[3].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[3].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[3].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[3].img);
+    }
+    else if(event.target.id == 'card Katrine' || event.target.id == 'img Katrine' || event.target.id == 'text Katrine' || event.target.id == 'button Katrine' || event.target.id == 'button-text Katrine'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[4].name;
+      document.querySelector('.popup-h4').innerHTML = pets[4].type + ' - ' + pets[4].breed;
+      document.querySelector('.popup-t').innerHTML = pets[4].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[4].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[4].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[4].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[4].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[4].img);
+    }
+    else if(event.target.id == 'card Jennifer' || event.target.id == 'img Jennifer' || event.target.id == 'text Jennifer' || event.target.id == 'button Jennifer' || event.target.id == 'button-text Jennifer'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[0].name;
+      document.querySelector('.popup-h4').innerHTML = pets[0].type + ' - ' + pets[0].breed;
+      document.querySelector('.popup-t').innerHTML = pets[0].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[0].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[0].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[0].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[0].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[0].img);
+    }
+    else if(event.target.id == 'card Woody' || event.target.id == 'img Woody' || event.target.id == 'text Woody' || event.target.id == 'button Woody' || event.target.id == 'button-text Woody'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[2].name;
+      document.querySelector('.popup-h4').innerHTML = pets[2].type + ' - ' + pets[2].breed;
+      document.querySelector('.popup-t').innerHTML = pets[2].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[2].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[2].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[2].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[2].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[2].img);
+    }
+    else if(event.target.id == 'card Sophia' || event.target.id == 'img Sophia' || event.target.id == 'text Sophia' || event.target.id == 'button Sophia' || event.target.id == 'button-text Sophia'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[1].name;
+      document.querySelector('.popup-h4').innerHTML = pets[1].type + ' - ' + pets[1].breed;
+      document.querySelector('.popup-t').innerHTML = pets[1].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[1].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[1].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[1].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[1].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[1].img);
+    }
+    else if(event.target.id == 'card Timmy' || event.target.id == 'img Timmy' || event.target.id == 'text Timmy' || event.target.id == 'button Timmy' || event.target.id == 'button-text Timmy'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[5].name;
+      document.querySelector('.popup-h4').innerHTML = pets[5].type + ' - ' + pets[5].breed;
+      document.querySelector('.popup-t').innerHTML = pets[5].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[5].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[5].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[5].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[5].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[5].img);
+    }
+    else if(event.target.id == 'card Charly' || event.target.id == 'img Charly' || event.target.id == 'text Charly' || event.target.id == 'button Charly' || event.target.id == 'button-text Charly'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[7].name;
+      document.querySelector('.popup-h4').innerHTML = pets[7].type + ' - ' + pets[7].breed;
+      document.querySelector('.popup-t').innerHTML = pets[7].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[7].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[7].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[7].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[7].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[7].img);
+    }
+    else if(event.target.id == 'card Freddie' || event.target.id == 'img Freddie' || event.target.id == 'text Freddie' || event.target.id == 'button Freddie' || event.target.id == 'button-text Freddie'){
+      popup.classList.toggle('hidden');
+      document.querySelector('.popup-h3').innerHTML = pets[6].name;
+      document.querySelector('.popup-h4').innerHTML = pets[6].type + ' - ' + pets[6].breed;
+      document.querySelector('.popup-t').innerHTML = pets[6].description;
+      document.querySelector('.popup-li-h5-white1').innerHTML = pets[6].age;
+      document.querySelector('.popup-li-h5-white2').innerHTML = pets[6].inoculations;
+      document.querySelector('.popup-li-h5-white3').innerHTML = pets[6].diseases;
+      document.querySelector('.popup-li-h5-white4').innerHTML = pets[6].parasites;
+      document.querySelector('.popup-img').setAttribute('src', pets[6].img);
+    }
   }
-  else if(event.target.id == 'card Katrine' || event.target.id == 'img Katrine' || event.target.id == 'text Katrine' || event.target.id == 'button Katrine' || event.target.id == 'button-text Katrine'){
-    document.querySelector('.popup-h3').innerHTML = pets[4].name;
-    document.querySelector('.popup-h4').innerHTML = pets[4].type + ' - ' + pets[4].breed;
-    document.querySelector('.popup-t').innerHTML = pets[4].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[4].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[4].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[4].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[4].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[4].img);
-  }
-  else if(event.target.id == 'card Jennifer' || event.target.id == 'img Jennifer' || event.target.id == 'text Jennifer' || event.target.id == 'button Jennifer' || event.target.id == 'button-text Jennifer'){
-    document.querySelector('.popup-h3').innerHTML = pets[0].name;
-    document.querySelector('.popup-h4').innerHTML = pets[0].type + ' - ' + pets[0].breed;
-    document.querySelector('.popup-t').innerHTML = pets[0].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[0].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[0].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[0].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[0].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[0].img);
-  }
-  else if(event.target.id == 'card Woody' || event.target.id == 'img Woody' || event.target.id == 'text Woody' || event.target.id == 'button Woody' || event.target.id == 'button-text Woody'){
-    document.querySelector('.popup-h3').innerHTML = pets[2].name;
-    document.querySelector('.popup-h4').innerHTML = pets[2].type + ' - ' + pets[2].breed;
-    document.querySelector('.popup-t').innerHTML = pets[2].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[2].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[2].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[2].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[2].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[2].img);
-  }
-  else if(event.target.id == 'card Sophia' || event.target.id == 'img Sophia' || event.target.id == 'text Sophia' || event.target.id == 'button Sophia' || event.target.id == 'button-text Sophia'){
-    document.querySelector('.popup-h3').innerHTML = pets[1].name;
-    document.querySelector('.popup-h4').innerHTML = pets[1].type + ' - ' + pets[1].breed;
-    document.querySelector('.popup-t').innerHTML = pets[1].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[1].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[1].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[1].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[1].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[1].img);
-  }
-  else if(event.target.id == 'card Timmy' || event.target.id == 'img Timmy' || event.target.id == 'text Timmy' || event.target.id == 'button Timmy' || event.target.id == 'button-text Timmy'){
-    document.querySelector('.popup-h3').innerHTML = pets[5].name;
-    document.querySelector('.popup-h4').innerHTML = pets[5].type + ' - ' + pets[5].breed;
-    document.querySelector('.popup-t').innerHTML = pets[5].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[5].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[5].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[5].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[5].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[5].img);
-  }
-  else if(event.target.id == 'card Charly' || event.target.id == 'img Charly' || event.target.id == 'text Charly' || event.target.id == 'button Charly' || event.target.id == 'button-text Charly'){
-    document.querySelector('.popup-h3').innerHTML = pets[7].name;
-    document.querySelector('.popup-h4').innerHTML = pets[7].type + ' - ' + pets[7].breed;
-    document.querySelector('.popup-t').innerHTML = pets[7].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[7].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[7].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[7].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[7].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[7].img);
-  }
-  else if(event.target.id == 'card Freddie' || event.target.id == 'img Freddie' || event.target.id == 'text Freddie' || event.target.id == 'button Freddie' || event.target.id == 'button-text Freddie'){
-    document.querySelector('.popup-h3').innerHTML = pets[6].name;
-    document.querySelector('.popup-h4').innerHTML = pets[6].type + ' - ' + pets[6].breed;
-    document.querySelector('.popup-t').innerHTML = pets[6].description;
-    document.querySelector('.popup-li-h5-white1').innerHTML = pets[6].age;
-    document.querySelector('.popup-li-h5-white2').innerHTML = pets[6].inoculations;
-    document.querySelector('.popup-li-h5-white3').innerHTML = pets[6].diseases;
-    document.querySelector('.popup-li-h5-white4').innerHTML = pets[6].parasites;
-    document.querySelector('.popup-img').setAttribute('src', pets[6].img);
-  }
-}
-for (var i = 0 ; i < card.length; i++) {
-    card[i].addEventListener('click' , (event) => {
-        changeHTML(event);
-        popup.classList.toggle('hidden');
-        noflow();
-    }); 
- }
-
-popup.addEventListener('click' , (event) => {
-      if (event.target.classList.contains('popup') || event.target.classList.contains('popup-content') || event.target.classList.contains('exit')){
-        popup.classList.toggle('hidden');
-        haveflow();
-      }
+  
+  document.addEventListener('click' , (event) => {
+      changeHTML(event);        
+      noflow();
   }); 
+   
+  
+  document.addEventListener('click' , (event) => {
+        if (event.target.classList.contains('popup') || event.target.classList.contains('popup-content') || event.target.classList.contains('exit')){
+          popup.classList.toggle('hidden');
+          haveflow();
+        }
+    });
