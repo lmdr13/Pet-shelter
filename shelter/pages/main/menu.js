@@ -1,3 +1,4 @@
+console.log(110);
 const icon = document.getElementById('burger-menu-icon');
 const background = document.getElementById('main-nav');
 const menu = document.querySelector('.menu-header-list');
