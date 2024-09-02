@@ -13,7 +13,6 @@ let isOpen = false;
 
 document.addEventListener('click', (event) =>
 {
-    console.log(event)
     if (isOpen == false && (event.target.classList.contains('burger-menu-button-line') || event.target.classList.contains('burger-menu-button'))) {
         document.getElementById('burger-menu-icon1').classList.toggle('rotate-icon');
         icon.classList.toggle('rotate-icon');

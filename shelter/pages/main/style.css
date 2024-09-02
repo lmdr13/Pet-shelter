@@ -352,6 +352,10 @@ body {
     width: 100%;
     display: flex;
     justify-content: space-around;
+    
+}
+.cards_mid > .card:nth-child(n+4){
+    display: none;
 }
 .cards_right {
     position: absolute;
@@ -360,6 +364,9 @@ body {
     display: flex;
     justify-content: space-around;
 }
+.cards_right > .card:nth-child(n+4){
+    display: none;
+}
 .cards_left {
     right: 100%;
     position: absolute;
@@ -367,6 +374,11 @@ body {
     display: flex;
     justify-content: space-around;
 }
+.cards_left > .card:nth-child(n+4){
+    display: none;
+}
+
+
 .transition_mid{
     right: 0;
     transition: right 1s ease-in-out ;
@@ -379,13 +391,7 @@ body {
     right: -100%;
     transition: right 1s ease-in-out ;
 }
-/* .transition_mid_left{
-    left: 100%;
-    transition: all 1s ease-in-out ;
-}
-.transition_mid_right {
-    
-} */
+
 .arrow-button{
     display: flex;
     justify-content: center;
@@ -1302,7 +1308,13 @@ div.Learn_more-text {
     /* .slider-pets {
         max-width: calc(100% - 12px*2);
     } */
-    .card:nth-child(n+3) {
+    .cards_mid > .card:nth-child(n+3){
+        display: none;
+    }
+    .cards_left > .card:nth-child(n+3){
+        display: none;
+    }
+    .cards_right > .card:nth-child(n+3){
         display: none;
     }
     .arrow-button:first-child {

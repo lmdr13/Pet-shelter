@@ -38,7 +38,6 @@ function changeHTML(currPage) {
         cards[i].style.display = 'none';
         for (let j = 0; j < maxItems(); j++){
             if (cards[i].className == 'card' + ' ' + map.get(order[currPage-1][j])) {
-                console.log(cards[i]);
                 cards[i].style.order = j;
                 cards[i].style.display = 'flex';          
             }
@@ -124,7 +123,6 @@ window.addEventListener('resize', () =>
         
         if (size != items) {        
         items = size;
-        console.log(unite(order, items));
         maxPages = 48/items;
         order = changeArray(unite(order,items),items);
         currPage = minmax(currPage, 1, maxPages);
