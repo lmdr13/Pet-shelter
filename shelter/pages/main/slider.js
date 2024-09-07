@@ -30,6 +30,24 @@ window.addEventListener('resize', function(event)  {
       }
     }
   }
+  for (let i = 0; i < 8; i++){
+    mas[0].children[i].style.display = 'none';
+    for (let j = 0; j < maxItems(); j++){      
+      if (mas[0].children[i].classList.contains(map.get(cards_left[j]))){
+          mas[0].children[i].style.order = j;
+          mas[0].children[i].style.display = 'flex';
+      }
+    }
+  }
+  for (let i = 0; i < 8; i++){
+    mas[2].children[i].style.display = 'none';
+    for (let j = 0; j < maxItems(); j++){      
+      if (mas[2].children[i].classList.contains(map.get(cards_right[j]))){
+          mas[2].children[i].style.order = j;
+          mas[2].children[i].style.display = 'flex';
+      }
+    }
+  }
 }
 );
 const left_btn = document.getElementById('left_btn');
