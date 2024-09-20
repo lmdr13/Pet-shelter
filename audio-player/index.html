@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>audio-player</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <img class="background" src="./assets/img/lemonade.png">
+    <main class="main">
+        <div class="player-container">
+            <img class="img" src="./assets/img/lemonade.png">
+            <div class="control">
+                <img src="./assets/svg/play.png" class="play-btn hvr">                
+                <img src="./assets/svg/backward.png" class="backward-btn hvr">
+                <img src="./assets/svg/forward.png" class="forward-btn hvr">                
+                <h4 class="artist-name">Beyonce</h4>
+                <h5 class="song-title">Don't Hurt Yourself</h5>
+                <input class="progress-bar" type="range" id="progress-bar" min="0" max="233.717551" value="0" onchange="changeProgressBar()">
+                <h6 class="curr-time">00:00</h6>
+                <h6 class="max-time">3:53</h6>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer_container">
+            <div>
+                <span class="footer_text">© 2024 </span>
+                <a href="https://github.com/lmdr13" class="footer_text">lmdr13</a>
+            </div>
+            <a href="https://rs.school/courses/javascript-preschool-ru" class="footer_text">The Rolling Scopes School</a>
+        </div>
+    </footer>
+</body>
+</html>
