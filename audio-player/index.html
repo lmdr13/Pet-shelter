@@ -8,6 +8,9 @@
 </head>
 <body>
     <img class="background" src="./assets/img/lemonade.png">
+    <audio src="./assets/audio/beyonce.mp3" type="audio/mp3">
+        <!-- <source id="audiosrc" src="./assets/audio/beyonce.mp3" type="audio/mp3"> -->
+    </audio>
     <main class="main">
         <div class="player-container">
             <img class="img" src="./assets/img/lemonade.png">
@@ -17,7 +20,7 @@
                 <img src="./assets/svg/forward.png" class="forward-btn hvr">                
                 <h4 class="artist-name">Beyonce</h4>
                 <h5 class="song-title">Don't Hurt Yourself</h5>
-                <input class="progress-bar" type="range" id="progress-bar" min="0" max="233.717551" value="0" onchange="changeProgressBar()">
+                <input class="progress-bar" type="range" id="progress-bar" min="0" max="233.717551" value="0">
                 <h6 class="curr-time">00:00</h6>
                 <h6 class="max-time">3:53</h6>
             </div>
@@ -34,4 +37,5 @@
         </div>
     </footer>
 </body>
+<script src="./script.js"></script>
 </html>
